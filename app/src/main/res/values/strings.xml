@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">NoScroll</string>
+    <string name="service_label">NoScroll – Reels Blocker</string>
+    <string name="service_description">Blocks the Instagram Reels feed and Explore doomscrolling. DMs, stories, and reels friends send you in chats keep working. Only watches Instagram, and nothing leaves your phone.</string>
+</resources>
